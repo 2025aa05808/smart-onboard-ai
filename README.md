@@ -2,7 +2,7 @@
 
 Task-oriented employee onboarding assistant built with Streamlit, Python, and SQLite. All employees are fictional demo records.
 
-## ✨ Enhancements (Dec 2024)
+
 
 This version includes comprehensive enhancements addressing all 7 requirements:
 
